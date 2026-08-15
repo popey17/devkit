@@ -1,11 +1,11 @@
 package main
 
 import (
-	"devkit/internal/check"
-	"devkit/internal/git"
-	"devkit/internal/net"
-	"devkit/internal/port"
-	"devkit/internal/project"
+	"github.com/popey17/devkit/internal/check"
+	"github.com/popey17/devkit/internal/git"
+	"github.com/popey17/devkit/internal/net"
+	"github.com/popey17/devkit/internal/port"
+	"github.com/popey17/devkit/internal/project"
 	"fmt"
 	"os"
 )

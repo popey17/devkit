@@ -1,7 +1,7 @@
 package check
 
 import (
-	"devkit/internal/net"
+	"github.com/popey17/devkit/internal/net"
 	"fmt"
 	"os/exec"
 	"strings"

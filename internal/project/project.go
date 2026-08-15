@@ -1,7 +1,7 @@
 package project
 
 import (
-	"devkit/internal/git"
+	"github.com/popey17/devkit/internal/git"
 	"fmt"
 	"os"
 	"path/filepath"

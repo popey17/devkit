@@ -26,6 +26,12 @@ go build -o devkit .
 ./devkit <command> [args]
 ```
 
+Install from GitHub:
+
+```bash
+go install github.com/popey17/devkit@latest
+```
+
 ## Commands
 
 | Command | Description |
